@@ -1,6 +1,6 @@
 ### Satyajeet Rai
 
-Software & Machine Learning Engineer. I build ML systems end to end — data versioning, experiment tracking, REST APIs, containers and CI/CD on AWS — and LLM agents with LangGraph.
+Software & Machine Learning Engineer. I build ML systems end to end -> data versioning, experiment tracking, REST APIs, containers and CI/CD on AWS —> and LLM agents with LangGraph.
 
 **Portfolio → [satyajeetrai007.github.io](https://satyajeetrai007.github.io)**
 
